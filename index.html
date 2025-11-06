@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌅 Best Self Tracker | GitDaily</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🌅 Best Self Tracker</h1>
+        <p>Deviens une meilleure version de toi-même chaque jour.</p>
+      </header>
+
+      <!-- 🧩 Daily Habits -->
+      <section id="habits">
+        <h2>🧱 Mes habitudes du jour</h2>
+        <div class="habit-list">
+          <label
+            ><input type="checkbox" data-habit="water" /> Boire 2L d’eau
+            💧</label
+          >
+          <label
+            ><input type="checkbox" data-habit="exercise" /> Faire du sport
+            🏋️‍♂️</label
+          >
+          <label
+            ><input type="checkbox" data-habit="reading" /> Lire 10 pages
+            📚</label
+          >
+          <label
+            ><input type="checkbox" data-habit="gratitude" /> Dire merci
+            🙏</label
+          >
+        </div>
+        <p id="progress-text">Progression : 0%</p>
+        <div class="progress-bar"><div id="progress"></div></div>
+      </section>
+
+      <!-- ✍️ Daily Reflection -->
+      <section id="reflection">
+        <h2>🧘 Réflexion du jour</h2>
+        <form id="reflection-form">
+          <label>🌟 Qu’est-ce qui s’est bien passé aujourd’hui ?</label>
+          <textarea id="good" placeholder="Tes victoires du jour..."></textarea>
+
+          <label>🧠 Que peux-tu améliorer ?</label>
+          <textarea
+            id="improve"
+            placeholder="Tes axes de progression..."
+          ></textarea>
+
+          <label>❤️ Pour quoi es-tu reconnaissant aujourd’hui ?</label>
+          <textarea
+            id="gratitude"
+            placeholder="Exprime ta gratitude..."
+          ></textarea>
+
+          <button type="submit">💾 Sauvegarder la réflexion</button>
+        </form>
+        <p id="save-message"></p>
+      </section>
+
+      <footer>
+        <p>🌞 Chaque jour compte — GitDaily Challenge</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
